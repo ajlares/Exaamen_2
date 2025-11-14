@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 848409ee8ba454f42a5ddff137688a27, type: 3}
+  m_Name: ReferenceImageLibrary
+  m_EditorClassIdentifier: Unity.XR.ARSubsystems::UnityEngine.XR.ARSubsystems.XRReferenceImageLibrary
+  m_GuidLow: 4739946938114479417
+  m_GuidHigh: 5986408066849672890
+  m_DataStore:
+    m_Storage: []
+  m_Images:
+  - m_SerializedGuid:
+      m_GuidLow: 5499495788794901226
+      m_GuidHigh: 8201311956914884285
+    m_SerializedTextureGuid:
+      m_GuidLow: 14147160721654545996
+      m_GuidHigh: 4703576937015648123
+    m_Size: {x: 0, y: 0}
+    m_SpecifySize: 0
+    m_Name: verde
+    m_Texture: {fileID: 2800000, guid: b293fe4ccfb8c4547b9f89b84d764641, type: 3}
+  - m_SerializedGuid:
+      m_GuidLow: 5702399040201581917
+      m_GuidHigh: 7810374080234127762
+    m_SerializedTextureGuid:
+      m_GuidLow: 3005150536856627505
+      m_GuidHigh: 11537814050298948202
+    m_Size: {x: 0, y: 0}
+    m_SpecifySize: 0
+    m_Name: azul
+    m_Texture: {fileID: 2800000, guid: c5e9e931707d29b46a6a94b0bf8c1ea0, type: 3}
